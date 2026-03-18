@@ -1,0 +1,4 @@
+interface:
+  display_name: "Jacob Checkpoint"
+  short_description: "Jacob-style implementation gate"
+  default_prompt: "Use $jacob-checkpoint to run a final Jacob-style checkpoint on this implementation before you finalize."
